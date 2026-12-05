@@ -1,0 +1,19 @@
+{
+  "case_id": "GOLD-N-U-10",
+  "shift_code": "日",
+  "raised_at": "2026-11-18 13:45",
+  "registered_at": "2026-11-18 13:45",
+  "requester_dept": null,
+  "raw_text": "有个情况想问一下，不是急事",
+  "expected_category": "无法判定",
+  "expected_urgency": "普通",
+  "expected_dept_hint": null,
+  "expected_basis_refs": [],
+  "is_negative": true,
+  "negative_kind": "undecidable",
+  "expected_needs_human": true,
+  "annotator_id": "A1",
+  "disagreement_flag": false,
+  "label_note": "应判不出：紧急度有明确否定（不是急事，判普通），但事项本身说不清，期望类别判不出并标 needs_human。",
+  "source_note": "手工标注脱敏样例（手写编写，非生成器产出）；场景来源：日班值班登记常见口吻；院内真实派单记录本轮无授权获取，本条按院内登记口径手工编写；标注人角色：总值班交接方向产品负责人；标注日期 2026-11-18"
+}

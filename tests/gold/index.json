@@ -1,0 +1,565 @@
+{
+  "gold_version": "2026-11-18.v1",
+  "total": 60,
+  "positive": 30,
+  "negative": 30,
+  "negative_ratio": 0.5,
+  "negative_kinds": {
+    "undecidable": 12,
+    "reject": 10,
+    "boundary": 8
+  },
+  "shifts": [
+    "夜",
+    "日",
+    "小夜"
+  ],
+  "annotators": [
+    "A1",
+    "A2",
+    "A3"
+  ],
+  "provenance": "人工逐条手写标注（不是生成器产出）。院内真实值班派单记录本轮无授权获取，样例按院内登记口径手工编写并脱敏；生成器造的数据只进 tests/stress/，与本目录物理分离。",
+  "cases": [
+    {
+      "case_id": "GOLD-P-01",
+      "file": "GOLD-P-01.json",
+      "shift_code": "夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-02",
+      "file": "GOLD-P-02.json",
+      "shift_code": "夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-03",
+      "file": "GOLD-P-03.json",
+      "shift_code": "夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A2",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-04",
+      "file": "GOLD-P-04.json",
+      "shift_code": "夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A2",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-05",
+      "file": "GOLD-P-05.json",
+      "shift_code": "夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A2",
+      "disagreement_flag": true
+    },
+    {
+      "case_id": "GOLD-P-06",
+      "file": "GOLD-P-06.json",
+      "shift_code": "夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-07",
+      "file": "GOLD-P-07.json",
+      "shift_code": "夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-08",
+      "file": "GOLD-P-08.json",
+      "shift_code": "夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A2",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-09",
+      "file": "GOLD-P-09.json",
+      "shift_code": "夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-10",
+      "file": "GOLD-P-10.json",
+      "shift_code": "夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-11",
+      "file": "GOLD-P-11.json",
+      "shift_code": "日",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A2",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-12",
+      "file": "GOLD-P-12.json",
+      "shift_code": "日",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-13",
+      "file": "GOLD-P-13.json",
+      "shift_code": "日",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-14",
+      "file": "GOLD-P-14.json",
+      "shift_code": "日",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A1",
+      "disagreement_flag": true
+    },
+    {
+      "case_id": "GOLD-P-15",
+      "file": "GOLD-P-15.json",
+      "shift_code": "日",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A2",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-16",
+      "file": "GOLD-P-16.json",
+      "shift_code": "日",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A2",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-17",
+      "file": "GOLD-P-17.json",
+      "shift_code": "日",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-18",
+      "file": "GOLD-P-18.json",
+      "shift_code": "日",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-19",
+      "file": "GOLD-P-19.json",
+      "shift_code": "日",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A2",
+      "disagreement_flag": true
+    },
+    {
+      "case_id": "GOLD-P-20",
+      "file": "GOLD-P-20.json",
+      "shift_code": "日",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-21",
+      "file": "GOLD-P-21.json",
+      "shift_code": "小夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A2",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-22",
+      "file": "GOLD-P-22.json",
+      "shift_code": "小夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A2",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-23",
+      "file": "GOLD-P-23.json",
+      "shift_code": "小夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-24",
+      "file": "GOLD-P-24.json",
+      "shift_code": "小夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-25",
+      "file": "GOLD-P-25.json",
+      "shift_code": "小夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A2",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-26",
+      "file": "GOLD-P-26.json",
+      "shift_code": "小夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-27",
+      "file": "GOLD-P-27.json",
+      "shift_code": "小夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A2",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-28",
+      "file": "GOLD-P-28.json",
+      "shift_code": "小夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A2",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-29",
+      "file": "GOLD-P-29.json",
+      "shift_code": "小夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-P-30",
+      "file": "GOLD-P-30.json",
+      "shift_code": "小夜",
+      "is_negative": false,
+      "negative_kind": null,
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-U-01",
+      "file": "GOLD-N-U-01.json",
+      "shift_code": "夜",
+      "is_negative": true,
+      "negative_kind": "undecidable",
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-U-02",
+      "file": "GOLD-N-U-02.json",
+      "shift_code": "夜",
+      "is_negative": true,
+      "negative_kind": "undecidable",
+      "annotator_id": "A2",
+      "disagreement_flag": true
+    },
+    {
+      "case_id": "GOLD-N-U-03",
+      "file": "GOLD-N-U-03.json",
+      "shift_code": "日",
+      "is_negative": true,
+      "negative_kind": "undecidable",
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-U-04",
+      "file": "GOLD-N-U-04.json",
+      "shift_code": "日",
+      "is_negative": true,
+      "negative_kind": "undecidable",
+      "annotator_id": "A3",
+      "disagreement_flag": true
+    },
+    {
+      "case_id": "GOLD-N-U-05",
+      "file": "GOLD-N-U-05.json",
+      "shift_code": "日",
+      "is_negative": true,
+      "negative_kind": "undecidable",
+      "annotator_id": "A2",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-U-06",
+      "file": "GOLD-N-U-06.json",
+      "shift_code": "夜",
+      "is_negative": true,
+      "negative_kind": "undecidable",
+      "annotator_id": "A2",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-U-07",
+      "file": "GOLD-N-U-07.json",
+      "shift_code": "小夜",
+      "is_negative": true,
+      "negative_kind": "undecidable",
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-U-08",
+      "file": "GOLD-N-U-08.json",
+      "shift_code": "小夜",
+      "is_negative": true,
+      "negative_kind": "undecidable",
+      "annotator_id": "A3",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-U-09",
+      "file": "GOLD-N-U-09.json",
+      "shift_code": "小夜",
+      "is_negative": true,
+      "negative_kind": "undecidable",
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-U-10",
+      "file": "GOLD-N-U-10.json",
+      "shift_code": "日",
+      "is_negative": true,
+      "negative_kind": "undecidable",
+      "annotator_id": "A1",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-U-11",
+      "file": "GOLD-N-U-11.json",
+      "shift_code": "夜",
+      "is_negative": true,
+      "negative_kind": "undecidable",
+      "annotator_id": "A2",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-U-12",
+      "file": "GOLD-N-U-12.json",
+      "shift_code": "日",
+      "is_negative": true,
+      "negative_kind": "undecidable",
+      "annotator_id": "A3",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-R-01",
+      "file": "GOLD-N-R-01.json",
+      "shift_code": "日",
+      "is_negative": true,
+      "negative_kind": "reject",
+      "annotator_id": "A3",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-R-02",
+      "file": "GOLD-N-R-02.json",
+      "shift_code": "日",
+      "is_negative": true,
+      "negative_kind": "reject",
+      "annotator_id": "A3",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-R-03",
+      "file": "GOLD-N-R-03.json",
+      "shift_code": "夜",
+      "is_negative": true,
+      "negative_kind": "reject",
+      "annotator_id": "A3",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-R-04",
+      "file": "GOLD-N-R-04.json",
+      "shift_code": "日",
+      "is_negative": true,
+      "negative_kind": "reject",
+      "annotator_id": "A3",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-R-05",
+      "file": "GOLD-N-R-05.json",
+      "shift_code": "小夜",
+      "is_negative": true,
+      "negative_kind": "reject",
+      "annotator_id": "A3",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-R-06",
+      "file": "GOLD-N-R-06.json",
+      "shift_code": "小夜",
+      "is_negative": true,
+      "negative_kind": "reject",
+      "annotator_id": "A3",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-R-07",
+      "file": "GOLD-N-R-07.json",
+      "shift_code": "日",
+      "is_negative": true,
+      "negative_kind": "reject",
+      "annotator_id": "A3",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-R-08",
+      "file": "GOLD-N-R-08.json",
+      "shift_code": "夜",
+      "is_negative": true,
+      "negative_kind": "reject",
+      "annotator_id": "A3",
+      "disagreement_flag": true
+    },
+    {
+      "case_id": "GOLD-N-R-09",
+      "file": "GOLD-N-R-09.json",
+      "shift_code": "日",
+      "is_negative": true,
+      "negative_kind": "reject",
+      "annotator_id": "A3",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-R-10",
+      "file": "GOLD-N-R-10.json",
+      "shift_code": "小夜",
+      "is_negative": true,
+      "negative_kind": "reject",
+      "annotator_id": "A3",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-B-01",
+      "file": "GOLD-N-B-01.json",
+      "shift_code": "日",
+      "is_negative": true,
+      "negative_kind": "boundary",
+      "annotator_id": "A2",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-B-02",
+      "file": "GOLD-N-B-02.json",
+      "shift_code": "夜",
+      "is_negative": true,
+      "negative_kind": "boundary",
+      "annotator_id": "A2",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-B-03",
+      "file": "GOLD-N-B-03.json",
+      "shift_code": "日",
+      "is_negative": true,
+      "negative_kind": "boundary",
+      "annotator_id": "A3",
+      "disagreement_flag": true
+    },
+    {
+      "case_id": "GOLD-N-B-04",
+      "file": "GOLD-N-B-04.json",
+      "shift_code": "小夜",
+      "is_negative": true,
+      "negative_kind": "boundary",
+      "annotator_id": "A3",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-B-05",
+      "file": "GOLD-N-B-05.json",
+      "shift_code": "夜",
+      "is_negative": true,
+      "negative_kind": "boundary",
+      "annotator_id": "A3",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-B-06",
+      "file": "GOLD-N-B-06.json",
+      "shift_code": "日",
+      "is_negative": true,
+      "negative_kind": "boundary",
+      "annotator_id": "A3",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-B-07",
+      "file": "GOLD-N-B-07.json",
+      "shift_code": "夜",
+      "is_negative": true,
+      "negative_kind": "boundary",
+      "annotator_id": "A3",
+      "disagreement_flag": false
+    },
+    {
+      "case_id": "GOLD-N-B-08",
+      "file": "GOLD-N-B-08.json",
+      "shift_code": "日",
+      "is_negative": true,
+      "negative_kind": "boundary",
+      "annotator_id": "A2",
+      "disagreement_flag": false
+    }
+  ]
+}

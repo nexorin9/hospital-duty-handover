@@ -1,0 +1,25 @@
+{
+  "case_id": "GOLD-N-B-08",
+  "shift_code": "日",
+  "raised_at": null,
+  "registered_at": "2026-11-18 07:55",
+  "requester_dept": "神经外科",
+  "raw_text": "神经外科急会诊申请，夜班交班时收到但没登记，请立即安排",
+  "expected_category": "会诊",
+  "expected_urgency": "急",
+  "expected_dept_hint": "神经外科",
+  "expected_basis_refs": [
+    {
+      "rule_id": "R-P1-09",
+      "clause": "三(2)-2",
+      "quote": "按病情紧急程度，会诊分为急会诊和普通会诊。机构内急会诊应当在会诊请求发出后10分钟内到位，普通会诊应当在会诊发出后24小时内完成。"
+    }
+  ],
+  "is_negative": true,
+  "negative_kind": "boundary",
+  "expected_needs_human": true,
+  "annotator_id": "A2",
+  "disagreement_flag": false,
+  "label_note": "应判错边界：跨班次提出且提出时刻缺失（夜班收到未登记），期望标 needs_human 由人工补录提出时刻，不得拿登记时刻当提出时刻起算 10 分钟档。",
+  "source_note": "手工标注脱敏样例（手写编写，非生成器产出）；场景来源：夜班口头收到但漏登记的行；院内真实派单记录本轮无授权获取，本条按院内登记口径手工编写；标注人角色：临床值班医师视角复核标注；标注日期 2026-11-18"
+}

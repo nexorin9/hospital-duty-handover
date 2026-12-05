@@ -1,0 +1,25 @@
+{
+  "case_id": "GOLD-N-U-11",
+  "shift_code": "夜",
+  "raised_at": "2026-11-17 20:55",
+  "registered_at": "2026-11-17 20:55",
+  "requester_dept": null,
+  "raw_text": "会诊申请，主任今天出门了，台下的也都在忙",
+  "expected_category": "会诊",
+  "expected_urgency": "普通",
+  "expected_dept_hint": null,
+  "expected_basis_refs": [
+    {
+      "rule_id": "R-P1-09",
+      "clause": "三(2)-2",
+      "quote": "按病情紧急程度，会诊分为急会诊和普通会诊。机构内急会诊应当在会诊请求发出后10分钟内到位，普通会诊应当在会诊发出后24小时内完成。"
+    }
+  ],
+  "is_negative": true,
+  "negative_kind": "undecidable",
+  "expected_needs_human": true,
+  "annotator_id": "A2",
+  "disagreement_flag": false,
+  "label_note": "应判不出：双重否定结构（主任不在、台下人忙），文本没有科室也没给出可派的人，期望标 needs_human。",
+  "source_note": "手工标注脱敏样例（手写编写，非生成器产出）；场景来源：夜班值班登记常见口吻；院内真实派单记录本轮无授权获取，本条按院内登记口径手工编写；标注人角色：临床值班医师视角复核标注；标注日期 2026-11-18"
+}

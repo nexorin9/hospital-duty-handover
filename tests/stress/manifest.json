@@ -1,0 +1,10 @@
+{
+  "seed": 20261118,
+  "count": 1000,
+  "dirtyRate": 0.05,
+  "date": "2026-11-18",
+  "stress_rows": 1000,
+  "fixture_rows": 37,
+  "fixture_dirty": 5,
+  "note": "生成器只产 tests/stress 与 tests/fixtures，人工标注金标准 tests/gold 物理隔离"
+}

@@ -1,0 +1,91 @@
+# 制度依据表：值班交接判定所引用的条款原句。
+# 纪律：条款原文只能来自 domain/corpus 命中的语料；制度没有的细节标「经验推断」进 rules/pending.json，
+# 严禁虚构条款号或臆造数字（如「交班须 15 分钟内完成」——制度里没有这个数）。
+#
+# 本表共 10 条（R-P1-01…R-P1-10），逐条与 rules/basis.snapshot.txt 比对；
+# 校验命令：npm run basis:validate（命中不足或出现表外条款号即非零退出）。
+basis_version: "2026-11-18.v2"
+rules:
+  - rule_id: R-P1-01
+    source_file: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    doc_no: 国卫医发〔2018〕8号
+    clause: 五(2)-1
+    quote: >-
+      医疗机构应当建立全院性医疗值班体系，包括临床、医技、护理部门以及提供诊疗支持的后勤部门，明确值班岗位职责并保证常态运行。
+    operator: 值班表按 临床/医技/护理/后勤 四类展开，四类各 ≥1 岗位在班 → 通过；缺类 → coverage_gap
+    effective: "2018-01-01"
+  - rule_id: R-P1-02
+    source_file: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    doc_no: 国卫医发〔2018〕8号
+    clause: 五(2)-2
+    quote: >-
+      医疗机构实行医院总值班制度，有条件的医院可以在医院总值班外，单独设置医疗总值班和护理总值班。总值班人员需接受相应的培训并经考核合格。
+    operator: 存在 post=总值班 → 通过；缺失 → no_duty_officer，阻断本班派单
+    effective: "2018-01-01"
+  - rule_id: R-P1-03
+    source_file: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    doc_no: 国卫医发〔2018〕8号
+    clause: 五(2)-3
+    quote: >-
+      医疗机构及科室应当明确各值班岗位职责、值班人员资质和人数。值班表应当在全院公开，值班表应当涵盖与患者诊疗相关的所有岗位和时间。
+    operator: 时刻 t 落在班次窗口且该岗位有在岗人 → covered；否则该岗位在 t 不可派单并列 coverage_gap
+    effective: "2018-01-01"
+  - rule_id: R-P1-04
+    source_file: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    doc_no: 国卫医发〔2018〕8号
+    clause: 五(2)-4
+    quote: >-
+      当值医务人员中必须有本机构执业的医务人员，非本机构执业医务人员不得单独值班。当值人员不得擅自离岗，休息时应当在指定的地点休息。
+    operator: 候选集过滤 practicing_org == 本机构 或同岗位有本机构执业者同岗；off_duty == true 一律剔除
+    effective: "2018-01-01"
+  - rule_id: R-P1-05
+    source_file: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    doc_no: 国卫医发〔2018〕8号
+    clause: 五(2)-5
+    quote: >-
+      各级值班人员应当确保通讯畅通。
+    operator: 联系方式非空 → 可派单；为空 → 降级「仅电话通知」，不进入自动派单
+    effective: "2018-01-01"
+  - rule_id: R-P1-06
+    source_file: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    doc_no: 国卫医发〔2018〕8号
+    clause: 五(2)-6
+    quote: >-
+      四级手术患者手术当日和急危重患者必须床旁交班。
+    operator: category ∈ {四级手术, 急危重} 或 urgency = 急危重 → handover_mode = 床旁交班，清单单列
+    effective: "2018-01-01"
+  - rule_id: R-P1-07
+    source_file: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    doc_no: 国卫医发〔2018〕8号
+    clause: 五(2)-7
+    quote: >-
+      值班期间所有的诊疗活动必须及时记入病历。
+    operator: category ∈ {会诊, 抢救, 危重处置} → 检查 encounter_id；缺失 → missing_chart_ref（提示项，不阻断派单）
+    effective: "2018-01-01"
+  - rule_id: R-P1-08
+    source_file: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    doc_no: 国卫医发〔2018〕8号
+    clause: 五(2)-8
+    quote: >-
+      交接班内容应当专册记录，并由交班人员和接班人员共同签字确认。
+    operator: handover_from 与 handover_to 均非空 → 方可置 handed_over；任一为空 → 停在 assigned 并报 missing_signature
+    effective: "2018-01-01"
+  - rule_id: R-P1-09
+    source_file: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    doc_no: 国卫医发〔2018〕8号
+    clause: 三(2)-2
+    quote: >-
+      按病情紧急程度，会诊分为急会诊和普通会诊。机构内急会诊应当在会诊请求发出后10分钟内到位，普通会诊应当在会诊发出后24小时内完成。
+    operator: category=会诊 时：urgency=急 → 首响时限 10 分钟；否则 24 小时
+    effective: "2018-01-01"
+    sla_minutes:
+      急: 10
+      普通: 1440
+  - rule_id: R-P1-10
+    source_file: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    doc_no: 国卫医发〔2018〕8号
+    clause: 七(2)-2
+    quote: >-
+      医疗机构应当建立抢救资源配置与紧急调配的机制，确保各单元抢救设备和药品可用。建立绿色通道机制，确保急危重患者优先救治。医疗机构应当为非本机构诊疗范围内的急危重患者的转诊提供必要的帮助。
+    operator: urgency=急危重 → 优先级置顶，跳过普通队列，走绿色通道
+    effective: "2018-01-01"

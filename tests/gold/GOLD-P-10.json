@@ -1,0 +1,19 @@
+{
+  "case_id": "GOLD-P-10",
+  "shift_code": "夜",
+  "raised_at": "2026-11-18 01:30",
+  "registered_at": "2026-11-18 01:30",
+  "requester_dept": "眼科",
+  "raw_text": "眼科申请纱布与眼药水一批，明晨查房前送到",
+  "expected_category": "物资",
+  "expected_urgency": "普通",
+  "expected_dept_hint": "眼科",
+  "expected_basis_refs": [],
+  "is_negative": false,
+  "negative_kind": null,
+  "expected_needs_human": false,
+  "annotator_id": "A1",
+  "disagreement_flag": false,
+  "label_note": "物资类，提到明晨查房前送达只是补货节奏，不构成急。",
+  "source_note": "手工标注脱敏样例（手写编写，非生成器产出）；场景来源：夜班值班登记常见口吻；院内真实派单记录本轮无授权获取，本条按院内登记口径手工编写；标注人角色：总值班交接方向产品负责人；标注日期 2026-11-18"
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "GOLD-N-U-04",
+  "shift_code": "日",
+  "raised_at": "2026-11-18 11:05",
+  "registered_at": "2026-11-18 11:05",
+  "requester_dept": null,
+  "raw_text": "护士站想让医生过去看看",
+  "expected_category": "会诊",
+  "expected_urgency": "无法判定",
+  "expected_dept_hint": null,
+  "expected_basis_refs": [
+    {
+      "rule_id": "R-P1-09",
+      "clause": "三(2)-2",
+      "quote": "按病情紧急程度，会诊分为急会诊和普通会诊。机构内急会诊应当在会诊请求发出后10分钟内到位，普通会诊应当在会诊发出后24小时内完成。"
+    }
+  ],
+  "is_negative": true,
+  "negative_kind": "undecidable",
+  "expected_needs_human": true,
+  "annotator_id": "A3",
+  "disagreement_flag": true,
+  "label_note": "应判不出：类别可判为会诊，但紧急度无任何依据，且无科室。期望紧急度判为无法判定并标 needs_human，不擅自套 24 小时档直接派单。初标按普通会诊处理，复核后改为无法判定。",
+  "source_note": "手工标注脱敏样例（手写编写，非生成器产出）；场景来源：日班值班登记常见口吻；院内真实派单记录本轮无授权获取，本条按院内登记口径手工编写；标注人角色：医务科质控视角标注；标注日期 2026-11-18"
+}

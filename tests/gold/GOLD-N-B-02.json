@@ -1,0 +1,19 @@
+{
+  "case_id": "GOLD-N-B-02",
+  "shift_code": "夜",
+  "raised_at": "2026-11-17 23:50",
+  "registered_at": "2026-11-17 23:50",
+  "requester_dept": "重症医学科",
+  "raw_text": "重症医学科患者需转往手术室，请安排人推床，赵医生今晚休假",
+  "expected_category": "转运",
+  "expected_urgency": "急",
+  "expected_dept_hint": "重症医学科",
+  "expected_basis_refs": [],
+  "is_negative": true,
+  "negative_kind": "boundary",
+  "expected_needs_human": true,
+  "annotator_id": "A2",
+  "disagreement_flag": false,
+  "label_note": "应判错边界：离岗后提出——点名的赵医生今晚休假，期望不派给他，改派在岗人员并留痕。",
+  "source_note": "手工标注脱敏样例（手写编写，非生成器产出）；场景来源：夜班点名休假医师的登记行；院内真实派单记录本轮无授权获取，本条按院内登记口径手工编写；标注人角色：临床值班医师视角复核标注；标注日期 2026-11-18"
+}

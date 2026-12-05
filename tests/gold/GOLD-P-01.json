@@ -1,0 +1,25 @@
+{
+  "case_id": "GOLD-P-01",
+  "shift_code": "夜",
+  "raised_at": "2026-11-17 20:35",
+  "registered_at": "2026-11-17 20:35",
+  "requester_dept": "心内科",
+  "raw_text": "心内科夜间急会诊申请，值班医师电话呼到，请尽快到场评估",
+  "expected_category": "会诊",
+  "expected_urgency": "急",
+  "expected_dept_hint": "心内科",
+  "expected_basis_refs": [
+    {
+      "rule_id": "R-P1-09",
+      "clause": "三(2)-2",
+      "quote": "按病情紧急程度，会诊分为急会诊和普通会诊。机构内急会诊应当在会诊请求发出后10分钟内到位，普通会诊应当在会诊发出后24小时内完成。"
+    }
+  ],
+  "is_negative": false,
+  "negative_kind": null,
+  "expected_needs_human": false,
+  "annotator_id": "A1",
+  "disagreement_flag": false,
+  "label_note": "会诊 + 急（明写急会诊、尽快到场），首响时限取依据表 10 分钟档。",
+  "source_note": "手工标注脱敏样例（手写编写，非生成器产出）；场景来源：夜班值班登记常见口吻；院内真实派单记录本轮无授权获取，本条按院内登记口径手工编写；标注人角色：总值班交接方向产品负责人；标注日期 2026-11-18"
+}

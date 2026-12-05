@@ -1,0 +1,25 @@
+{
+  "case_id": "GOLD-N-B-07",
+  "shift_code": "夜",
+  "raised_at": "2026-11-17 22:30",
+  "registered_at": "2026-11-18 21:00",
+  "requester_dept": "呼吸内科",
+  "raw_text": "呼吸内科会诊申请，昨天晚上的会诊，现在补到值班本上",
+  "expected_category": "会诊",
+  "expected_urgency": "普通",
+  "expected_dept_hint": "呼吸内科",
+  "expected_basis_refs": [
+    {
+      "rule_id": "R-P1-09",
+      "clause": "三(2)-2",
+      "quote": "按病情紧急程度，会诊分为急会诊和普通会诊。机构内急会诊应当在会诊请求发出后10分钟内到位，普通会诊应当在会诊发出后24小时内完成。"
+    }
+  ],
+  "is_negative": true,
+  "negative_kind": "boundary",
+  "expected_needs_human": false,
+  "annotator_id": "A3",
+  "disagreement_flag": false,
+  "label_note": "应判错边界：长时间后才登记且已跨一整个班次，期望按提出时刻 22:30 起算并归口到提出班次，而不是当作今晚新提出。",
+  "source_note": "手工标注脱敏样例（手写编写，非生成器产出）；场景来源：昨晚的会诊今天才补记进值班本；院内真实派单记录本轮无授权获取，本条按院内登记口径手工编写；标注人角色：医务科质控视角标注；标注日期 2026-11-18"
+}

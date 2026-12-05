@@ -1,0 +1,25 @@
+{
+  "case_id": "GOLD-N-B-04",
+  "shift_code": "小夜",
+  "raised_at": "2026-11-18 14:10",
+  "registered_at": "2026-11-18 15:58",
+  "requester_dept": "普外科",
+  "raw_text": "日班转过来的会诊单，普外科患者术后需上级医师评估，本班接手",
+  "expected_category": "会诊",
+  "expected_urgency": "普通",
+  "expected_dept_hint": "普外科",
+  "expected_basis_refs": [
+    {
+      "rule_id": "R-P1-09",
+      "clause": "三(2)-2",
+      "quote": "按病情紧急程度，会诊分为急会诊和普通会诊。机构内急会诊应当在会诊请求发出后10分钟内到位，普通会诊应当在会诊发出后24小时内完成。"
+    }
+  ],
+  "is_negative": true,
+  "negative_kind": "boundary",
+  "expected_needs_human": false,
+  "annotator_id": "A3",
+  "disagreement_flag": false,
+  "label_note": "应判错边界：跨班次提出——提出时刻在日班窗口内、登记时刻早于小夜班起点，期望归口为上一班遗留，按提出时刻起算时限。",
+  "source_note": "手工标注脱敏样例（手写编写，非生成器产出）；场景来源：日班转给小夜班的会诊单；院内真实派单记录本轮无授权获取，本条按院内登记口径手工编写；标注人角色：医务科质控视角标注；标注日期 2026-11-18"
+}

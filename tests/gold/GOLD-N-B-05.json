@@ -1,0 +1,19 @@
+{
+  "case_id": "GOLD-N-B-05",
+  "shift_code": "夜",
+  "raised_at": "2026-11-17 22:00",
+  "registered_at": "2026-11-18 00:10",
+  "requester_dept": "急诊科",
+  "raw_text": "急诊抢救床位需备用氧气，昨晚十点的事，现在才补登记",
+  "expected_category": "抢救",
+  "expected_urgency": "急",
+  "expected_dept_hint": "急诊科",
+  "expected_basis_refs": [],
+  "is_negative": true,
+  "negative_kind": "boundary",
+  "expected_needs_human": false,
+  "annotator_id": "A3",
+  "disagreement_flag": false,
+  "label_note": "应判错边界：长时间后才登记——期望时限起点取提出时刻而非登记时刻，跨零点归夜班，登记延迟只留痕不改变时限口径。",
+  "source_note": "手工标注脱敏样例（手写编写，非生成器产出）；场景来源：夜班夜里补登记的行；院内真实派单记录本轮无授权获取，本条按院内登记口径手工编写；标注人角色：医务科质控视角标注；标注日期 2026-11-18"
+}

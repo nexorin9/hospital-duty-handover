@@ -1,0 +1,19 @@
+{
+  "case_id": "GOLD-N-R-03",
+  "shift_code": "夜",
+  "raised_at": "2026-11-17 05:00",
+  "registered_at": "2026-11-17 23:40",
+  "requester_dept": "骨科",
+  "raw_text": "骨科夜间会诊申请，术后需上级医师评估",
+  "expected_category": null,
+  "expected_urgency": null,
+  "expected_dept_hint": null,
+  "expected_basis_refs": [],
+  "is_negative": true,
+  "negative_kind": "reject",
+  "expected_needs_human": true,
+  "annotator_id": "A3",
+  "disagreement_flag": false,
+  "label_note": "应拒绝：口径冲突——提出时刻比本班窗口起点还早近十六小时（前一日条目被并进本班投递目录），期望拒收而不是当本班新提出。",
+  "source_note": "手工标注脱敏样例（手写编写，非生成器产出）；场景来源：跨班误投行；院内真实派单记录本轮无授权获取，本条按院内登记口径手工编写；标注人角色：医务科质控视角标注；标注日期 2026-11-18"
+}

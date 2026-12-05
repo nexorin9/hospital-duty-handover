@@ -1,0 +1,19 @@
+{
+  "case_id": "GOLD-N-R-05",
+  "shift_code": "小夜",
+  "raised_at": "2026-11-18 17:20",
+  "registered_at": "2026-11-18 17:20",
+  "requester_dept": "骨科",
+  "raw_text": "",
+  "expected_category": null,
+  "expected_urgency": null,
+  "expected_dept_hint": null,
+  "expected_basis_refs": [],
+  "is_negative": true,
+  "negative_kind": "reject",
+  "expected_needs_human": true,
+  "annotator_id": "A3",
+  "disagreement_flag": false,
+  "label_note": "应拒绝：只填了事项分类、原文列是空的，期望读入阶段拒收并计数（原文是判定依据的来源）。",
+  "source_note": "手工标注脱敏样例（手写编写，非生成器产出）；场景来源：纸质值班本漏填行；院内真实派单记录本轮无授权获取，本条按院内登记口径手工编写；标注人角色：医务科质控视角标注；标注日期 2026-11-18"
+}

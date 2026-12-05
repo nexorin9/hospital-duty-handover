@@ -1,0 +1,139 @@
+/* ==========================================================================
+   总值班受理交接系统 · 设计令牌
+   真源：design-system/default/tokens.json（本文件与 JSON 逐项一致，
+        由 `npm run tokens:check` 校验，防止两处漂移）。
+   基准：uis/UI_BASELINE.md（字号阶梯 / 8px 栅格 / 语义四色 / 动效四档）。
+
+   两档语义、两个载体：
+     浅色档 :root          → 导出报告页 package.html 与打印（主交付）
+     深色档 [data-theme=dark] → 终端会话与终端回放页
+   语义角色两档一一对应，只是取值不同 —— 与基线「深色模式必须走独立令牌」一致。
+   ========================================================================== */
+
+/* === 浅色档：导出报告页 / 打印 === */
+:root {
+  /* 颜色 · 中性 */
+  --color-surface: #F7F8F8;
+  --color-surface-raised: #FFFFFF;
+  --color-surface-header: #F3F5F7;
+  --color-border: #E4E7EB;
+  --color-text: #1A1F24;
+  --color-text-muted: #5B6670;
+  --color-text-placeholder: #98A2AC;
+
+  /* 颜色 · 主色（机构识别色：深青） */
+  --color-accent: #0B5563;
+  --color-accent-hover: #094A56;
+  --color-accent-soft: #E3EFF1;
+
+  /* 颜色 · 语义四色（状态专用，不得挪用为装饰） */
+  --color-danger: #B42318;
+  --color-danger-soft: #FCEEEC;
+  --color-warning: #B54708;
+  --color-warning-soft: #FDF3E7;
+  --color-success: #067647;
+  --color-success-soft: #E7F5EF;
+  --color-info: #175CD3;
+  --color-info-soft: #EAF1FD;
+
+  /* 焦点环：与相邻色对比 ≥ 3:1 */
+  --color-focus-ring: #0B5563;
+
+  /* 字体族（中文系统栈，不引联网字体） */
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC",
+    "Source Han Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas,
+    "Liberation Mono", monospace;
+
+  /* 字号阶梯（基线 11/12/13/14/16/20/26/32，Web 端换算 rem） */
+  --text-2xs: 0.6875rem;
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.875rem;
+  --text-lg: 1rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.625rem;
+  --text-3xl: 2rem;
+
+  /* 行高 */
+  --lh-tight: 1.25;
+  --lh-body: 1.5;
+  --lh-table: 1.35;
+  --lh-number: 1.1;
+
+  /* 字重（中文只用 400/500/600） */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  /* 间距：4 基数、8 主格 */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* 圆角：卡片 / 浮层 / 模态三级 */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-pill: 999px;
+
+  /* 阴影：卡片 / 浮层 / 模态三级 */
+  --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.06), 0 1px 3px rgba(16, 24, 40, 0.10);
+  --shadow-overlay: 0 4px 12px rgba(16, 24, 40, 0.12);
+  --shadow-modal: 0 12px 32px rgba(16, 24, 40, 0.18);
+
+  /* 动效：四档时长，只用在前三处 */
+  --dur-1: 120ms;
+  --dur-2: 180ms;
+  --dur-3: 240ms;
+  --dur-4: 320ms;
+  --ease-enter: cubic-bezier(.2, .8, .2, 1);
+  --ease-exit: cubic-bezier(.4, 0, 1, 1);
+  --ease-move: ease-in-out;
+
+  /* 表格行高 */
+  --row-head: 40px;
+  --row-h: 36px;
+  --row-h-compact: 32px;
+  --row-h-click: 44px;
+
+  /* 版式 */
+  --sidebar-w: 240px;
+  --content-max: 1280px;
+}
+
+/* === 深色档：终端会话 / 终端回放页 === */
+[data-theme="dark"] {
+  --color-surface: #0F1115;
+  --color-surface-raised: #171A21;
+  --color-surface-header: #12151B;
+  --color-border: #2A2F37;
+  --color-text: #E6E6E6;
+  --color-text-muted: #9AA4B0;
+  --color-text-placeholder: #6B7580;
+
+  --color-accent: #6BA7FF;
+  --color-accent-hover: #8FBEFF;
+  --color-accent-soft: #16263A;
+
+  --color-danger: #E5484D;
+  --color-danger-soft: #3A1D1D;
+  --color-warning: #F5A623;
+  --color-warning-soft: #3A2E14;
+  --color-success: #3E9B4F;
+  --color-success-soft: #16301F;
+  --color-info: #6BA7FF;
+  --color-info-soft: #16263A;
+
+  --color-focus-ring: #6BA7FF;
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.40), 0 1px 3px rgba(0, 0, 0, 0.50);
+  --shadow-overlay: 0 4px 12px rgba(0, 0, 0, 0.55);
+  --shadow-modal: 0 12px 32px rgba(0, 0, 0, 0.65);
+}

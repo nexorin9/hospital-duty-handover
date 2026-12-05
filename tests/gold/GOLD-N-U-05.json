@@ -1,0 +1,25 @@
+{
+  "case_id": "GOLD-N-U-05",
+  "shift_code": "日",
+  "raised_at": "2026-11-18 12:15",
+  "registered_at": "2026-11-18 12:15",
+  "requester_dept": "消化内科",
+  "raw_text": "消化内科会诊申请，值班的不是李医生，是临时换了人",
+  "expected_category": "会诊",
+  "expected_urgency": "普通",
+  "expected_dept_hint": "消化内科",
+  "expected_basis_refs": [
+    {
+      "rule_id": "R-P1-09",
+      "clause": "三(2)-2",
+      "quote": "按病情紧急程度，会诊分为急会诊和普通会诊。机构内急会诊应当在会诊请求发出后10分钟内到位，普通会诊应当在会诊发出后24小时内完成。"
+    }
+  ],
+  "is_negative": true,
+  "negative_kind": "undecidable",
+  "expected_needs_human": true,
+  "annotator_id": "A2",
+  "disagreement_flag": false,
+  "label_note": "应判不出：否定结构「值班的不是李医生」——当班人身份与值班表对不上，期望不凭名字派单，标 needs_human 交总值班确认。",
+  "source_note": "手工标注脱敏样例（手写编写，非生成器产出）；场景来源：日班值班登记常见口吻；院内真实派单记录本轮无授权获取，本条按院内登记口径手工编写；标注人角色：临床值班医师视角复核标注；标注日期 2026-11-18"
+}

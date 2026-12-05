@@ -1,0 +1,35 @@
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# 运行时数据与日志（跑批产物不入库）
+out/
+logs/
+data/
+tmp/
+temp/
+.cache/
+
+# 凭据（.env.example 是模板，必须入库）
+.env
+.env.*
+!.env.example
+
+# 运行时垃圾
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+*.log
+*.tmp
+*.temp
+
+# round 元数据（不进项目仓库）
+score.json
+
+.DS_Store
